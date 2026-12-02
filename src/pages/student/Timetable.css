@@ -1,0 +1,379 @@
+/* =================================
+   TIMETABLE PAGE
+================================= */
+
+.timetable-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f4f7fb;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.timetable-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.timetable-header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #172033;
+}
+
+.timetable-header p {
+  margin: 7px 0 0;
+  color: #64748b;
+  font-size: 15px;
+}
+
+
+/* =================================
+   BACK BUTTON
+================================= */
+
+.timetable-back-btn {
+  padding: 10px 18px;
+  border: 1px solid #d7deea;
+  border-radius: 8px;
+  background: white;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.timetable-back-btn:hover {
+  background: #eff6ff;
+}
+
+
+/* =================================
+   MAIN CARD
+================================= */
+
+.timetable-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+}
+
+
+/* =================================
+   SECTION
+================================= */
+
+.timetable-section {
+  margin-bottom: 35px;
+}
+
+.timetable-section:last-child {
+  margin-bottom: 0;
+}
+
+.timetable-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.timetable-section-title h3 {
+  margin: 0;
+  font-size: 19px;
+  color: #172033;
+}
+
+
+/* =================================
+   EMPTY STATE
+================================= */
+
+.timetable-empty {
+  padding: 35px;
+  text-align: center;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.timetable-empty-icon {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.timetable-empty h4 {
+  margin: 0 0 6px;
+  color: #334155;
+  font-size: 17px;
+}
+
+.timetable-empty p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+
+/* =================================
+   TABLE WRAPPER
+================================= */
+
+.timetable-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+
+/* =================================
+   TABLE
+================================= */
+
+.timetable-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+.timetable-table th {
+  padding: 14px 16px;
+  text-align: left;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 700;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.timetable-table td {
+  padding: 15px 16px;
+  color: #475569;
+  font-size: 14px;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.timetable-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+.timetable-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =================================
+   SUBJECT
+================================= */
+
+.timetable-subject {
+  color: #172033 !important;
+  font-weight: 600;
+}
+
+
+/* =================================
+   DAY BADGE
+================================= */
+
+.day-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+/* =================================
+   TIME
+================================= */
+
+.timetable-time {
+  white-space: nowrap;
+  color: #334155 !important;
+  font-weight: 600;
+}
+
+
+/* =================================
+   ROOM
+================================= */
+
+.room-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* =================================
+   OFFICIAL TIMETABLE
+================================= */
+
+.official-timetable {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 18px;
+  background: #f8fafc;
+}
+
+.official-timetable img {
+  display: block;
+  width: 100%;
+  max-height: 700px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: white;
+}
+
+
+/* =================================
+   PDF / FILE
+================================= */
+
+.timetable-file {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.timetable-file-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.timetable-file-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 20px;
+}
+
+.timetable-file-info strong {
+  color: #172033;
+  font-size: 14px;
+}
+
+.timetable-file-info span {
+  display: block;
+  margin-top: 3px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.timetable-view-btn {
+  padding: 9px 15px;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.timetable-view-btn:hover {
+  background: #1d4ed8;
+}
+
+
+/* =================================
+   LOADING
+================================= */
+
+.timetable-loading {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f7fb;
+}
+
+.timetable-loading p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+
+/* =================================
+   ERROR
+================================= */
+
+.timetable-error {
+  padding: 15px 18px;
+  border-radius: 9px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+  .timetable-page {
+    padding: 18px;
+  }
+
+  .timetable-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .timetable-card {
+    padding: 18px;
+  }
+
+  .timetable-header h1 {
+    font-size: 25px;
+  }
+
+  .official-timetable img {
+    max-height: 500px;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .timetable-page {
+    padding: 12px;
+  }
+
+  .timetable-card {
+    padding: 14px;
+  }
+
+  .timetable-section-title h3 {
+    font-size: 17px;
+  }
+}

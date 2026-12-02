@@ -1,0 +1,452 @@
+/* =================================
+   EVENT MANAGEMENT - MAIN LAYOUT
+================================= */
+
+.notices-welcome {
+  padding: 30px;
+  margin-bottom: 28px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #4338ca, #6366f1, #818cf8);
+  color: #ffffff;
+  box-shadow: 0 12px 30px rgba(79, 70, 229, 0.16);
+}
+
+.notices-welcome .admin-small-label {
+  color: #e0e7ff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.notices-welcome h2 {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0 0 12px;
+}
+
+.notices-welcome > p:last-child {
+  max-width: 700px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #eef2ff;
+  margin: 0;
+}
+
+/* =================================
+   ALERT MESSAGES
+================================= */
+
+.notices-alert {
+  padding: 14px 18px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.notices-alert-success {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.notices-alert-error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+/* =================================
+   PANELS
+================================= */
+
+.notices-panel {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 26px;
+  margin-bottom: 28px;
+  box-shadow: 0 6px 22px rgba(15, 23, 42, 0.045);
+}
+
+.notices-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.notices-panel-heading .admin-small-label {
+  color: #6366f1;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin: 0 0 8px;
+}
+
+.notices-panel-heading h2 {
+  color: #111827;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* =================================
+   FORM
+================================= */
+
+.notices-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.notices-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #374151;
+  font-size: 13px;
+  font-weight: 700;
+  min-width: 0;
+}
+
+.notices-form input,
+.notices-form select,
+.notices-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  background: #ffffff;
+  color: #111827;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.notices-form input,
+.notices-form select {
+  min-height: 46px;
+}
+
+.notices-form textarea {
+  resize: vertical;
+  min-height: 130px;
+  line-height: 1.6;
+}
+
+.notices-form input:focus,
+.notices-form select:focus,
+.notices-form textarea:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.notices-form input:disabled {
+  background: #f3f4f6;
+  cursor: not-allowed;
+}
+
+.notices-form input[type="file"] {
+  padding: 10px;
+  background: #f9fafb;
+}
+
+.notices-form input[type="file"]::file-selector-button {
+  padding: 8px 12px;
+  margin-right: 12px;
+  border: none;
+  border-radius: 7px;
+  background: #e0e7ff;
+  color: #4338ca;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.notices-form small {
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.notices-full-width {
+  grid-column: 1 / -1;
+}
+
+/* =================================
+   FORM BUTTONS
+================================= */
+
+.notices-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.notices-primary-button,
+.notices-secondary-button,
+.notices-edit-button,
+.notices-delete-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 17px;
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.notices-primary-button {
+  background: #4f46e5;
+  color: #ffffff;
+}
+
+.notices-primary-button:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+.notices-secondary-button {
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+}
+
+.notices-secondary-button:hover {
+  background: #e5e7eb;
+}
+
+.notices-primary-button:disabled,
+.notices-secondary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =================================
+   EMPTY STATE
+================================= */
+
+.notices-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 20px;
+  text-align: center;
+  border: 1px dashed #d1d5db;
+  border-radius: 14px;
+  background: #f9fafb;
+}
+
+.notices-empty-state > span {
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.notices-empty-state h3 {
+  margin: 0 0 8px;
+  color: #111827;
+  font-size: 18px;
+}
+
+.notices-empty-state p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =================================
+   EVENTS TABLE
+================================= */
+
+.notices-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.notices-table {
+  width: 100%;
+  min-width: 1000px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.notices-table thead {
+  background: #f8fafc;
+}
+
+.notices-table th {
+  padding: 15px 16px;
+  color: #6b7280;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  white-space: nowrap;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.notices-table td {
+  padding: 17px 16px;
+  color: #374151;
+  font-size: 13px;
+  vertical-align: top;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.notices-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.notices-table tbody tr:hover {
+  background: #fafaff;
+}
+
+.notices-table td strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #111827;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.notices-table td small {
+  display: block;
+  max-width: 300px;
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.notices-table td a {
+  color: #4f46e5;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.notices-table td a:hover {
+  text-decoration: underline;
+}
+
+/* =================================
+   BADGES AND ACTIONS
+================================= */
+
+.notices-target-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #eef2ff;
+  color: #4338ca;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.notices-row-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.notices-edit-button {
+  min-height: 34px;
+  padding: 7px 12px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 12px;
+}
+
+.notices-edit-button:hover {
+  background: #dbeafe;
+}
+
+.notices-delete-button {
+  min-height: 34px;
+  padding: 7px 12px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 12px;
+}
+
+.notices-delete-button:hover {
+  background: #fee2e2;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+  .notices-panel {
+    padding: 22px;
+  }
+
+  .notices-welcome {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .notices-welcome {
+    padding: 22px;
+    border-radius: 14px;
+  }
+
+  .notices-welcome h2 {
+    font-size: 23px;
+  }
+
+  .notices-panel {
+    padding: 17px;
+    border-radius: 14px;
+  }
+
+  .notices-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .notices-form {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .notices-full-width {
+    grid-column: auto;
+  }
+
+  .notices-form-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .notices-primary-button,
+  .notices-secondary-button {
+    width: 100%;
+  }
+}

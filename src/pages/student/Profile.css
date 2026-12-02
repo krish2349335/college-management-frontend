@@ -1,0 +1,294 @@
+/* ================================
+   PROFILE PAGE
+================================ */
+
+.profile-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f4f7fb;
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+.profile-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.profile-page-header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #172033;
+}
+
+.profile-page-header p {
+  margin: 7px 0 0;
+  color: #64748b;
+  font-size: 15px;
+}
+
+
+/* ================================
+   BACK BUTTON
+================================ */
+
+.profile-back-btn {
+  border: 1px solid #d6deea;
+  background: white;
+  color: #2563eb;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.profile-back-btn:hover {
+  background: #eff6ff;
+}
+
+
+/* ================================
+   MAIN PROFILE CARD
+================================ */
+
+.profile-main-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+}
+
+
+/* ================================
+   PROFILE TOP
+================================ */
+
+.profile-top {
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+}
+
+
+/* ================================
+   PROFILE PHOTO
+================================ */
+
+.profile-photo-large {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 4px solid rgba(255, 255, 255, 0.35);
+  flex-shrink: 0;
+}
+
+.profile-photo-large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-photo-large span {
+  font-size: 34px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+
+/* ================================
+   PROFILE NAME
+================================ */
+
+.profile-top-info h2 {
+  margin: 0 0 6px;
+  font-size: 25px;
+  text-transform: capitalize;
+}
+
+.profile-top-info p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+
+/* ================================
+   PROFILE CONTENT
+================================ */
+
+.profile-content {
+  padding: 30px;
+}
+
+
+/* ================================
+   SECTION
+================================ */
+
+.profile-section {
+  margin-bottom: 30px;
+}
+
+.profile-section:last-child {
+  margin-bottom: 0;
+}
+
+.profile-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.profile-section-title h3 {
+  margin: 0;
+  font-size: 19px;
+  color: #172033;
+}
+
+
+/* ================================
+   INFORMATION GRID
+================================ */
+
+.profile-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+
+/* ================================
+   INFORMATION ITEM
+================================ */
+
+.profile-info-item {
+  padding: 18px;
+  background: #f8fafc;
+  border: 1px solid #e5eaf1;
+  border-radius: 10px;
+}
+
+.profile-info-item span {
+  display: block;
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 7px;
+}
+
+.profile-info-item strong {
+  display: block;
+  font-size: 15px;
+  color: #172033;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+
+/* ================================
+   ACADEMIC HIGHLIGHTS
+================================ */
+
+.academic-highlight {
+  border-left: 4px solid #2563eb;
+}
+
+
+/* ================================
+   LOADING
+================================ */
+
+.profile-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f7fb;
+}
+
+.profile-loading p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+
+/* ================================
+   ERROR
+================================ */
+
+.profile-error {
+  margin-top: 20px;
+  padding: 14px 18px;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+  .profile-page {
+    padding: 18px;
+  }
+
+  .profile-page-header {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  .profile-top {
+    padding: 24px;
+  }
+
+  .profile-content {
+    padding: 20px;
+  }
+
+  .profile-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .profile-page {
+    padding: 12px;
+  }
+
+  .profile-top {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-page-header h1 {
+    font-size: 25px;
+  }
+
+  .profile-photo-large {
+    width: 80px;
+    height: 80px;
+  }
+}

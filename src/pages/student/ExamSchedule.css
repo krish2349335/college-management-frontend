@@ -1,0 +1,229 @@
+.exam-page {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+/* Header */
+.exam-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.exam-label {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #2563eb;
+}
+
+.exam-header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.exam-subtitle {
+  margin: 8px 0 0;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* Back Button */
+.exam-back-button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.exam-back-button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* Exam List */
+.exam-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Exam Card */
+.exam-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+/* Card Header */
+.exam-card-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.exam-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  border-radius: 13px;
+  font-size: 24px;
+}
+
+.exam-card-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #9ca3af;
+}
+
+.exam-card-header h2 {
+  margin: 0;
+  font-size: 21px;
+  color: #111827;
+}
+
+/* File Area */
+.exam-file {
+  margin-top: 22px;
+  width: 100%;
+}
+
+/* Image Schedule */
+.exam-image {
+  display: block;
+  width: 100%;
+  max-height: 750px;
+  object-fit: contain;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fafafa;
+}
+
+/* PDF */
+.pdf-container {
+  width: 100%;
+  height: 700px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.exam-pdf {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Action */
+.exam-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+.exam-open-button {
+  display: inline-block;
+  text-decoration: none;
+  background: #2563eb;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.exam-open-button:hover {
+  background: #1d4ed8;
+}
+
+/* Loading */
+.exam-message {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 45px 25px;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* Error */
+.exam-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 16px;
+  padding: 25px;
+  text-align: center;
+  color: #dc2626;
+}
+
+/* Empty */
+.exam-empty {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 55px 25px;
+  text-align: center;
+}
+
+.exam-empty-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.exam-empty h2 {
+  margin: 0 0 8px;
+  color: #374151;
+}
+
+.exam-empty p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .exam-page {
+    padding: 20px;
+  }
+
+  .exam-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .exam-back-button {
+    width: 100%;
+  }
+
+  .pdf-container {
+    height: 500px;
+  }
+
+  .exam-card {
+    padding: 18px;
+  }
+}

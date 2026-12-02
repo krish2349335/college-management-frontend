@@ -1,0 +1,387 @@
+.teacher-management-page {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+.teacher-management-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.admin-page-label {
+  margin: 0 0 6px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.teacher-management-header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #111827;
+}
+
+.teacher-management-subtitle {
+  margin: 8px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.teacher-header-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.teacher-back-button,
+.teacher-add-button {
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.teacher-back-button {
+  background: #111827;
+  color: white;
+}
+
+.teacher-add-button {
+  background: #2563eb;
+  color: white;
+}
+
+.teacher-back-button:hover {
+  background: #374151;
+}
+
+.teacher-add-button:hover {
+  background: #1d4ed8;
+}
+
+/* FILTER */
+
+.teacher-filter-card {
+  display: grid;
+  grid-template-columns: 2fr 1fr auto;
+  gap: 16px;
+  align-items: end;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 28px;
+}
+
+.teacher-search-box label,
+.teacher-filter-box label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.teacher-search-box input,
+.teacher-filter-box select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  outline: none;
+  background: white;
+}
+
+.teacher-search-box input:focus,
+.teacher-filter-box select:focus {
+  border-color: #2563eb;
+}
+
+.teacher-clear-button {
+  border: none;
+  background: #e5e7eb;
+  color: #374151;
+  padding: 11px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* HEADER */
+
+.teacher-list-header {
+  margin-bottom: 15px;
+}
+
+.teacher-list-header h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.teacher-list-header p {
+  margin: 5px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* TABLE */
+
+.teacher-table-container {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+.teacher-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1150px;
+}
+
+.teacher-table th {
+  background: #f9fafb;
+  color: #4b5563;
+  font-size: 13px;
+  text-align: left;
+  padding: 15px;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.teacher-table td {
+  padding: 15px;
+  border-bottom: 1px solid #f0f1f3;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.teacher-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.teacher-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.teacher-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+}
+
+/* ACTIONS */
+
+.teacher-action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.teacher-edit-button,
+.teacher-delete-button {
+  border: none;
+  padding: 8px 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.teacher-edit-button {
+  background: #2563eb;
+  color: white;
+}
+
+.teacher-delete-button {
+  background: #dc3545;
+  color: white;
+}
+
+.teacher-edit-button:hover {
+  background: #1d4ed8;
+}
+
+.teacher-delete-button:hover {
+  background: #b02a37;
+}
+
+/* MESSAGE */
+
+.teacher-message,
+.teacher-error,
+.teacher-empty {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+}
+
+.teacher-error {
+  color: #dc3545;
+}
+
+.teacher-empty-icon {
+  font-size: 42px;
+}
+
+/* MODAL */
+
+.teacher-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999;
+}
+
+.teacher-modal {
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.teacher-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.teacher-modal-header p {
+  margin: 0 0 5px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.teacher-modal-header h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.teacher-modal-close {
+  border: none;
+  background: transparent;
+  font-size: 30px;
+  color: #6b7280;
+  cursor: pointer;
+}
+
+.teacher-form-field {
+  margin-bottom: 17px;
+}
+
+.teacher-form-field label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.teacher-form-field input,
+.teacher-form-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  outline: none;
+}
+
+.teacher-form-field input:focus,
+.teacher-form-field select:focus {
+  border-color: #2563eb;
+}
+
+.teacher-form-field small {
+  display: block;
+  margin-top: 5px;
+  color: #6b7280;
+}
+
+.teacher-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.teacher-cancel-button,
+.teacher-save-button {
+  border: none;
+  padding: 11px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.teacher-cancel-button {
+  background: #e5e7eb;
+}
+
+.teacher-save-button {
+  background: #2563eb;
+  color: white;
+}
+
+@media (max-width: 800px) {
+  .teacher-management-page {
+    padding: 20px;
+  }
+
+  .teacher-management-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .teacher-header-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .teacher-back-button,
+  .teacher-add-button {
+    width: 100%;
+  }
+
+  .teacher-filter-card {
+    grid-template-columns: 1fr;
+  }
+
+  .teacher-action-buttons {
+    flex-direction: column;
+  }
+
+  .teacher-modal-actions {
+    flex-direction: column;
+  }
+
+  .teacher-cancel-button,
+  .teacher-save-button {
+    width: 100%;
+  }
+}

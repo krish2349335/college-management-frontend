@@ -1,0 +1,494 @@
+/* ========================================
+   FEES MANAGEMENT PAGE
+======================================== */
+
+.fees-management-page .admin-main {
+  min-width: 0;
+  background: #f5f7fb;
+}
+
+/* ========================================
+   WELCOME SECTION
+======================================== */
+
+.fees-welcome {
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #173b70, #2767a8);
+  color: #ffffff;
+  box-shadow: 0 8px 22px rgba(23, 59, 112, 0.12);
+}
+
+.fees-welcome .admin-small-label {
+  color: #d7e9ff;
+}
+
+.fees-welcome h2 {
+  margin: 8px 0;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.fees-welcome p:last-child {
+  margin-bottom: 0;
+  color: #e3efff;
+  line-height: 1.7;
+}
+
+/* ========================================
+   ALERT MESSAGES
+======================================== */
+
+.fees-alert {
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.fees-alert-success {
+  background: #e8f8ef;
+  color: #187443;
+  border: 1px solid #b8e8ca;
+}
+
+.fees-alert-error {
+  background: #fff0f0;
+  color: #a52828;
+  border: 1px solid #f2c1c1;
+}
+
+/* ========================================
+   STATISTICS CARDS
+======================================== */
+
+.fees-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 26px;
+}
+
+.fees-stat-card {
+  position: relative;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e7edf4;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(25, 48, 80, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fees-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 24px rgba(25, 48, 80, 0.08);
+}
+
+.fees-stat-card span {
+  display: block;
+  margin-bottom: 12px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.fees-stat-card h2 {
+  margin: 0;
+  color: #183b68;
+  font-size: 25px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   CONTENT PANELS
+======================================== */
+
+.fees-panel {
+  padding: 26px;
+  margin-bottom: 26px;
+  background: #ffffff;
+  border: 1px solid #e7edf4;
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(25, 48, 80, 0.04);
+}
+
+.fees-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.fees-panel-heading h2 {
+  margin: 6px 0 0;
+  color: #183b68;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+/* ========================================
+   FEE FORM
+======================================== */
+
+.fees-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 21px;
+}
+
+.fees-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #34445b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.fees-form input,
+.fees-form select {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 14px;
+  border: 1px solid #d9e2ed;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fees-form input:focus,
+.fees-form select:focus {
+  border-color: #3478c6;
+  box-shadow: 0 0 0 3px rgba(52, 120, 198, 0.12);
+}
+
+.fees-form input::placeholder {
+  color: #9aa7b8;
+}
+
+.fees-form select {
+  cursor: pointer;
+}
+
+/* ========================================
+   REMAINING AMOUNT
+======================================== */
+
+.fees-form-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 17px;
+  background: #f1f6fd;
+  border: 1px solid #dce9f8;
+  border-radius: 10px;
+}
+
+.fees-form-summary span {
+  color: #4c607a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.fees-form-summary strong {
+  color: #183b68;
+  font-size: 21px;
+  font-weight: 750;
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.fees-form-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 11px;
+}
+
+.fees-primary-button,
+.fees-secondary-button,
+.fees-edit-button,
+.fees-delete-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.fees-primary-button {
+  min-height: 44px;
+  padding: 12px 20px;
+  background: #1d5fa9;
+  color: #ffffff;
+}
+
+.fees-primary-button:hover {
+  background: #164c8a;
+  transform: translateY(-1px);
+}
+
+.fees-secondary-button {
+  min-height: 40px;
+  padding: 10px 16px;
+  background: #edf2f8;
+  color: #334155;
+}
+
+.fees-secondary-button:hover {
+  background: #dfe8f3;
+}
+
+.fees-edit-button {
+  padding: 8px 12px;
+  background: #e7f1ff;
+  color: #1e5ca0;
+}
+
+.fees-edit-button:hover {
+  background: #d5e7ff;
+}
+
+.fees-delete-button {
+  padding: 8px 12px;
+  background: #fff0f0;
+  color: #b42323;
+}
+
+.fees-delete-button:hover {
+  background: #ffdddd;
+}
+
+.fees-primary-button:disabled,
+.fees-secondary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ========================================
+   FEE RECORDS TABLE
+======================================== */
+
+.fees-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e7edf4;
+  border-radius: 11px;
+}
+
+.fees-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.fees-table thead {
+  background: #f5f8fc;
+}
+
+.fees-table th {
+  padding: 16px 14px;
+  border-bottom: 1px solid #e5ebf3;
+  color: #53647a;
+  font-size: 12px;
+  font-weight: 750;
+  text-align: left;
+}
+
+.fees-table td {
+  padding: 16px 14px;
+  border-bottom: 1px solid #edf1f6;
+  color: #34445b;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.fees-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.fees-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.fees-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+.fees-table td strong,
+.fees-table td small {
+  display: block;
+}
+
+.fees-table td strong {
+  margin-bottom: 5px;
+  color: #20344e;
+  font-size: 13px;
+}
+
+.fees-table td small {
+  color: #7a899c;
+  font-size: 11px;
+}
+
+.fees-paid-cell {
+  color: #16804a !important;
+  font-weight: 700;
+}
+
+.fees-remaining-cell {
+  color: #b66a0b !important;
+  font-weight: 700;
+}
+
+/* ========================================
+   PAYMENT STATUS BADGES
+======================================== */
+
+.fees-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.fees-status-paid {
+  background: #e5f8ed;
+  color: #177546;
+}
+
+.fees-status-partial {
+  background: #fff3d8;
+  color: #98620b;
+}
+
+.fees-status-pending {
+  background: #ffebeb;
+  color: #ad3030;
+}
+
+/* ========================================
+   ROW ACTIONS
+======================================== */
+
+.fees-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+
+.fees-empty-state {
+  padding: 40px 20px;
+  color: #738197;
+  text-align: center;
+}
+
+.fees-empty-state > span {
+  font-size: 36px;
+}
+
+.fees-empty-state h3 {
+  margin: 12px 0 7px;
+  color: #243b58;
+  font-size: 18px;
+}
+
+.fees-empty-state p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1200px) {
+  .fees-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .fees-welcome {
+    padding: 23px;
+  }
+
+  .fees-welcome h2 {
+    font-size: 23px;
+  }
+
+  .fees-panel {
+    padding: 20px;
+  }
+
+  .fees-panel-heading {
+    align-items: flex-start;
+  }
+
+  .fees-stat-card {
+    padding: 19px;
+  }
+
+  .fees-stat-card h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 560px) {
+  .fees-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .fees-form {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .fees-form-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .fees-primary-button,
+  .fees-form-actions .fees-secondary-button {
+    width: 100%;
+  }
+
+  .fees-panel-heading {
+    flex-direction: column;
+  }
+
+  .fees-welcome,
+  .fees-panel {
+    padding: 17px;
+    border-radius: 12px;
+  }
+}

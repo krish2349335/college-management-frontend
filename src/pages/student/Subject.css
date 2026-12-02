@@ -1,0 +1,534 @@
+/* ================================
+   SUBJECTS PAGE
+================================ */
+
+.subjects-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+.subjects-header {
+  min-height: 78px;
+  padding: 18px 38px;
+  background: #ffffff;
+  border-bottom: 1px solid #e6e9f0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.subjects-header-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.subjects-header h1 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.subjects-header p {
+  margin: 5px 0 0;
+  color: #7b8496;
+  font-size: 14px;
+}
+
+
+/* ================================
+   BUTTONS
+================================ */
+
+.back-button {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  background: #eef4ff;
+  color: #2563eb;
+  font-size: 22px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.2s ease;
+}
+
+.back-button:hover {
+  background: #2563eb;
+  color: #ffffff;
+  transform: translateX(-2px);
+}
+
+.profile-button {
+  border: 1px solid #e2e6ef;
+  background: #ffffff;
+  color: #30394d;
+
+  padding: 10px 17px;
+  border-radius: 9px;
+
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.profile-button:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+
+/* ================================
+   STUDENT INFO CARD
+================================ */
+
+.subject-info-card {
+  margin: 28px 38px 0;
+  padding: 22px 25px;
+
+  background: #ffffff;
+  border: 1px solid #e7eaf0;
+  border-radius: 14px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+
+  box-shadow: 0 3px 14px rgba(20, 35, 60, 0.04);
+}
+
+.info-item {
+  padding-right: 20px;
+  border-right: 1px solid #edf0f5;
+}
+
+.info-item:last-child {
+  border-right: none;
+}
+
+.info-item span {
+  display: block;
+  color: #8a93a5;
+  font-size: 12px;
+  margin-bottom: 7px;
+}
+
+.info-item strong {
+  display: block;
+  color: #20283a;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+
+/* ================================
+   MAIN CONTENT
+================================ */
+
+.subjects-content {
+  padding: 32px 38px 45px;
+}
+
+.subjects-title-row {
+  margin-bottom: 22px;
+}
+
+.subjects-title-row h2 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.subjects-title-row p {
+  margin: 6px 0 0;
+  color: #7b8496;
+  font-size: 14px;
+}
+
+
+/* ================================
+   SUBJECT GRID
+================================ */
+
+.subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+
+/* ================================
+   SUBJECT CARD
+================================ */
+
+.subject-detail-card {
+  background: #ffffff;
+  border: 1px solid #e7eaf0;
+  border-radius: 15px;
+
+  overflow: hidden;
+
+  box-shadow: 0 4px 16px rgba(20, 35, 60, 0.045);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.subject-detail-card:hover {
+  transform: translateY(-4px);
+  border-color: #d5e2ff;
+  box-shadow: 0 10px 25px rgba(20, 35, 60, 0.09);
+}
+
+
+/* ================================
+   CARD TOP
+================================ */
+
+.subject-card-top {
+  padding: 17px 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #f8faff;
+  border-bottom: 1px solid #edf0f6;
+}
+
+.subject-number {
+  width: 34px;
+  height: 34px;
+
+  border-radius: 9px;
+
+  background: #eaf1ff;
+  color: #2563eb;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.subject-code {
+  padding: 6px 10px;
+
+  border-radius: 7px;
+
+  background: #eef2ff;
+  color: #4f46e5;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+
+/* ================================
+   CARD BODY
+================================ */
+
+.subject-card-body {
+  padding: 20px;
+}
+
+.subject-card-body h3 {
+  margin: 0 0 20px;
+
+  color: #1c2537;
+
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+
+/* ================================
+   SUBJECT DETAILS
+================================ */
+
+.subject-details {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.detail-icon {
+  width: 35px;
+  height: 35px;
+
+  border-radius: 9px;
+
+  background: #f3f6fa;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 15px;
+}
+
+.detail-row small {
+  display: block;
+
+  color: #8b94a6;
+
+  font-size: 11px;
+  margin-bottom: 3px;
+}
+
+.detail-row strong {
+  display: block;
+
+  color: #3b4558;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* ================================
+   EMPTY / ERROR MESSAGE
+================================ */
+
+.subjects-message {
+  min-height: 260px;
+
+  background: #ffffff;
+  border: 1px solid #e7eaf0;
+  border-radius: 14px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 30px;
+}
+
+.subjects-message .empty-icon {
+  width: 62px;
+  height: 62px;
+
+  margin-bottom: 15px;
+
+  border-radius: 50%;
+
+  background: #eef4ff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 27px;
+}
+
+.subjects-message h3 {
+  margin: 0 0 7px;
+
+  font-size: 18px;
+}
+
+.subjects-message p {
+  margin: 0;
+
+  color: #7d8798;
+
+  font-size: 14px;
+}
+
+.error-message {
+  flex-direction: row;
+  justify-content: flex-start;
+
+  min-height: auto;
+
+  gap: 10px;
+
+  color: #b42318;
+  background: #fff7f7;
+  border-color: #ffd6d2;
+}
+
+.error-message span {
+  font-size: 18px;
+}
+
+.error-message p {
+  color: #b42318;
+}
+
+
+/* ================================
+   LOADING
+================================ */
+
+.subjects-loading {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.subjects-loading h2 {
+  margin: 18px 0 5px;
+  font-size: 20px;
+}
+
+.subjects-loading p {
+  margin: 0;
+  color: #7d8798;
+  font-size: 14px;
+}
+
+.loading-spinner {
+  width: 38px;
+  height: 38px;
+
+  border: 4px solid #e5eaf3;
+  border-top-color: #2563eb;
+
+  border-radius: 50%;
+
+  animation: subjectSpin 0.8s linear infinite;
+}
+
+@keyframes subjectSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+.subjects-footer {
+  padding: 20px 38px;
+
+  border-top: 1px solid #e5e8ef;
+  background: #ffffff;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.subjects-footer p {
+  margin: 0;
+  color: #8a93a5;
+  font-size: 12px;
+}
+
+.subjects-footer button {
+  border: none;
+  background: transparent;
+
+  color: #2563eb;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.subjects-footer button:hover {
+  text-decoration: underline;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 1000px) {
+
+  .subjects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .subject-info-card {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .info-item:nth-child(2) {
+    border-right: none;
+  }
+
+}
+
+
+@media (max-width: 700px) {
+
+  .subjects-header {
+    padding: 16px 20px;
+  }
+
+  .subjects-header h1 {
+    font-size: 21px;
+  }
+
+  .profile-button {
+    display: none;
+  }
+
+  .subject-info-card {
+    margin: 20px;
+    grid-template-columns: 1fr;
+  }
+
+  .info-item {
+    border-right: none;
+    border-bottom: 1px solid #edf0f5;
+    padding-bottom: 14px;
+  }
+
+  .info-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .subjects-content {
+    padding: 25px 20px;
+  }
+
+  .subjects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .subjects-footer {
+    padding: 18px 20px;
+  }
+
+}

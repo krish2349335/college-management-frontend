@@ -1,0 +1,434 @@
+.student-management-page {
+  min-height: 100vh;
+  padding: 32px;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+/* HEADER */
+
+.student-management-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.admin-page-label {
+  margin: 0 0 6px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.student-management-header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #111827;
+}
+
+.student-management-subtitle {
+  margin: 8px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.student-back-button {
+  border: none;
+  background: #111827;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.student-back-button:hover {
+  background: #374151;
+}
+
+/* FILTER */
+
+.student-filter-card {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr auto;
+  gap: 16px;
+  align-items: end;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 28px;
+}
+
+.student-search-box label,
+.student-filter-box label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.student-search-box input,
+.student-filter-box select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  outline: none;
+  background: white;
+  color: #111827;
+}
+
+.student-search-box input:focus,
+.student-filter-box select:focus {
+  border-color: #2563eb;
+}
+
+.clear-filter-button {
+  border: none;
+  background: #e5e7eb;
+  color: #374151;
+  padding: 11px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.clear-filter-button:hover {
+  background: #d1d5db;
+}
+
+/* LIST HEADER */
+
+.student-list-header {
+  margin-bottom: 15px;
+}
+
+.student-list-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #111827;
+}
+
+.student-list-header p {
+  margin: 5px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* TABLE */
+
+.student-table-container {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+
+.student-table th {
+  background: #f9fafb;
+  color: #4b5563;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+  padding: 15px;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.student-table td {
+  padding: 15px;
+  border-bottom: 1px solid #f0f1f3;
+  font-size: 14px;
+  color: #374151;
+  white-space: nowrap;
+}
+
+.student-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.student-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.student-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+/* ACTION BUTTONS */
+
+.student-action-buttons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.student-edit-button,
+.student-delete-button {
+  border: none;
+  padding: 8px 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.student-edit-button {
+  background: #2563eb;
+  color: white;
+}
+
+.student-edit-button:hover {
+  background: #1d4ed8;
+}
+
+.student-delete-button {
+  background: #dc3545;
+  color: white;
+}
+
+.student-delete-button:hover {
+  background: #b02a37;
+}
+
+/* MESSAGES */
+
+.student-management-message,
+.student-management-error,
+.student-management-empty {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+}
+
+.student-management-error {
+  color: #dc3545;
+}
+
+.student-empty-icon {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.student-management-empty h2 {
+  margin: 0;
+}
+
+.student-management-empty p {
+  color: #6b7280;
+}
+
+/* EDIT OVERLAY */
+
+.student-edit-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999;
+}
+
+/* EDIT MODAL */
+
+.student-edit-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.student-edit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.student-edit-header p {
+  margin: 0 0 5px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.student-edit-header h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #111827;
+}
+
+.student-modal-close {
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.student-modal-close:hover {
+  color: #111827;
+}
+
+/* FORM */
+
+.student-edit-field {
+  margin-bottom: 17px;
+}
+
+.student-edit-field label {
+  display: block;
+  margin-bottom: 7px;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.student-edit-field input,
+.student-edit-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: white;
+  color: #111827;
+  font-size: 14px;
+  outline: none;
+}
+
+.student-edit-field input:focus,
+.student-edit-field select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* MODAL BUTTONS */
+
+.student-edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.student-cancel-button,
+.student-save-button {
+  border: none;
+  padding: 11px 18px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.student-cancel-button {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.student-cancel-button:hover {
+  background: #d1d5db;
+}
+
+.student-save-button {
+  background: #2563eb;
+  color: white;
+}
+
+.student-save-button:hover {
+  background: #1d4ed8;
+}
+
+.student-cancel-button:disabled,
+.student-save-button:disabled,
+.student-modal-close:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .student-filter-card {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .student-search-box {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 700px) {
+  .student-management-page {
+    padding: 20px;
+  }
+
+  .student-management-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .student-filter-card {
+    grid-template-columns: 1fr;
+  }
+
+  .student-search-box {
+    grid-column: span 1;
+  }
+
+  .student-back-button {
+    width: 100%;
+  }
+
+  .student-action-buttons {
+    flex-direction: column;
+  }
+
+  .student-edit-button,
+  .student-delete-button {
+    width: 100%;
+  }
+
+  .student-edit-actions {
+    flex-direction: column;
+  }
+
+  .student-cancel-button,
+  .student-save-button {
+    width: 100%;
+  }
+}
